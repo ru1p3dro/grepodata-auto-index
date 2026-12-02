@@ -8,6 +8,7 @@
 // @grant        none
 // @license      MIT
 // @run-at       document-idle
+// @icon         https://raw.githubusercontent.com/ru1p3dro/grepodata-auto-index/main/icon.png
 // @homepageURL  https://github.com/ru1p3dro/grepodata-auto-index
 // @updateURL    https://raw.githubusercontent.com/ru1p3dro/grepodata-auto-index/main/grepodata-auto-index.user.js
 // @downloadURL  https://raw.githubusercontent.com/ru1p3dro/grepodata-auto-index/main/grepodata-auto-index.user.js
