@@ -8,7 +8,7 @@ Ein Userscript für Grepolis, das bei den Berichten, die du öffnest, automatisc
 
 - **Berichte im Posteingang:** Ein Bericht wird indexiert, sobald du ihn öffnest.
 - **Forenthreads:** Alle geteilten Berichte auf der Seite werden nacheinander indexiert, mit 1,5 Sekunden Abstand.
-- **Schalter:** Ein „Auto“-Knopf neben dem GrepoData-Knopf. Die Einstellung wird gespeichert und ist standardmäßig eingeschaltet.
+- **Schalter:** neben dem GrepoData-Knopf. „Auto“ gilt für Angriffe, Spionageberichte und alle anderen Berichte und ist standardmäßig eingeschaltet. Bei Unterstützungsberichten erscheint stattdessen ein eigener Schalter „Support“, standardmäßig aus: Bei einer Revolte nützen sie nichts, bei einer Belagerung kannst du ihn einschalten. Beide Einstellungen werden gespeichert.
 - **Anmeldung:** Ohne aktive GrepoData-Sitzung stoppt das Script nach der ersten Login-Abfrage (der Knopf zeigt „Auto !“) und läuft weiter, sobald du dich angemeldet und die Seite neu geladen hast.
 
 ## Voraussetzungen

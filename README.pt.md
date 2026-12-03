@@ -8,7 +8,7 @@ Userscript para o Grepolis que carrega automaticamente no botão **Index +** do 
 
 - **Relatórios da caixa de entrada:** o relatório é indexado assim que o abre.
 - **Tópicos do fórum:** todos os relatórios partilhados na página são indexados em sequência, com 1,5 segundos entre cada um.
-- **Interruptor:** um botão "Auto" ao lado do botão do GrepoData. A escolha fica guardada e vem ligado por omissão.
+- **Interruptores:** ao lado do botão do GrepoData. O "Auto" serve para ataques, espionagens e restantes relatórios e vem ligado por omissão. Nos relatórios de apoio aparece outro, "Apoios", desligado por omissão: numa revolta não servem para nada, mas num cerco pode ligá-lo. As duas escolhas ficam guardadas.
 - **Sessão:** sem sessão iniciada no GrepoData, o script pára após o primeiro pedido de login (o botão mostra "Auto !") e retoma quando iniciar sessão e recarregar a página.
 
 ## Requisitos

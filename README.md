@@ -8,7 +8,7 @@ A userscript for Grepolis that automatically clicks the **Index +** button of th
 
 - **Inbox reports:** a report is indexed as soon as you open it.
 - **Forum threads:** every shared report on the page is indexed in sequence, 1.5 seconds apart.
-- **On/off switch:** an "Auto" button next to the GrepoData button. The setting is remembered and is on by default.
+- **On/off switches:** next to the GrepoData button. "Auto" covers attacks, spy reports and every other report, and is on by default. On support reports a separate "Support" switch shows instead, off by default: they are useless during a revolt, but you can turn them on during a siege. Both settings are remembered.
 - **Login handling:** without an active GrepoData session, the script stops after the first login prompt (the button shows "Auto !") and resumes once you log in and reload the page.
 
 ## Requirements

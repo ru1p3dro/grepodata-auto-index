@@ -8,7 +8,7 @@ Un userscript pour Grepolis qui clique automatiquement sur le bouton **Index +**
 
 - **Rapports de la boîte de réception :** un rapport est indexé dès que vous l'ouvrez.
 - **Sujets du forum :** tous les rapports partagés de la page sont indexés à la suite, avec 1,5 seconde d'intervalle.
-- **Interrupteur :** un bouton « Auto » à côté du bouton GrepoData. Le réglage est mémorisé et activé par défaut.
+- **Interrupteurs :** à côté du bouton GrepoData. « Auto » couvre les attaques, les espionnages et tous les autres rapports, et il est activé par défaut. Sur les rapports de soutien, un interrupteur distinct « Support » apparaît à la place, désactivé par défaut : inutiles pendant une révolte, vous pouvez l'activer pendant un siège. Les deux réglages sont mémorisés.
 - **Connexion :** sans session GrepoData active, le script s'arrête après la première demande de connexion (le bouton affiche « Auto ! ») et reprend lorsque vous vous connectez et rechargez la page.
 
 ## Prérequis

@@ -8,7 +8,7 @@ Userscript para Grepolis que pulsa automáticamente el botón **Index +** del Gr
 
 - **Informes de la bandeja de entrada:** el informe se indexa en cuanto lo abres.
 - **Hilos del foro:** todos los informes compartidos de la página se indexan en secuencia, con 1,5 segundos entre cada uno.
-- **Interruptor:** un botón "Auto" junto al botón de GrepoData. El ajuste se guarda y viene activado por defecto.
+- **Interruptores:** junto al botón de GrepoData. "Auto" cubre ataques, espionajes y el resto de informes, y viene activado por defecto. En los informes de apoyo aparece otro, "Support", desactivado por defecto: en una revuelta no sirven de nada, pero en un asedio puedes activarlo. Ambos ajustes se guardan.
 - **Sesión:** sin sesión iniciada en GrepoData, el script se detiene tras el primer aviso de inicio de sesión (el botón muestra "Auto !") y se reanuda cuando inicias sesión y recargas la página.
 
 ## Requisitos
